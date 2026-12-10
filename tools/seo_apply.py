@@ -30,11 +30,11 @@ TITLE_OVERRIDES = {
     "blades/index.html": "Enchanted Blades in Kagurabachi | Enten, Cloud Gouger, Magatsumi",
     "manga/index.html": "Kagurabachi Manga Guide | Volumes, Chapters, Covers",
     "manga/synopses.html": "Kagurabachi Volume Synopses | All 12 Jump Comics Spines",
-    "manga/chapters.html": "Kagurabachi Chapter Index | Titles from Mission to Misaka",
+    "manga/chapters.html": "Kagurabachi Chapter Index | Titles from Mission to Yagira Villa",
     "manga/volumes.html": "Kagurabachi Volume Guide | Japanese &amp; English ISBNs",
     "manga/covers.html": "Kagurabachi Cover Studies | Twelve Japanese Jackets",
     "manga/color-pages.html": "Kagurabachi Color Pages | Jump Openings &amp; Pulls",
-    "manga/part-2.html": "Kagurabachi Part 2 | Princess, Irishima Talks, Misaka",
+    "manga/part-2.html": "Kagurabachi Part 2 | Princess, Irishima Talks, Yagira Villa",
     "manga/publication.html": "Kagurabachi Publication Record | Circulation, Awards, Anime",
     "arcs/index.html": "Kagurabachi Story Arcs | Vs. Sojo, Rakuzaichi, Seitei War",
     "analysis/index.html": "Kagurabachi Essays | Enten, Malediction, Revenge",
@@ -49,7 +49,7 @@ TITLE_OVERRIDES = {
     "media/anime.html": "Kagurabachi Anime | Cypic, April 2027 Countdown",
     "media/staff.html": "Kagurabachi Staff | Hokazono, Cypic, Takeuchi, Sasaki, Voices",
     "media/adaptations.html": "Kagurabachi Adaptations | Manga, Voiced Comic, Anime, UNION ARENA",
-    "world/register.html": "Kagurabachi Name Register | Every Named Figure Through Ch. 131",
+    "world/register.html": "Kagurabachi Name Register | Every Named Figure Through Ch. 142",
     "world/techniques.html": "Kagurabachi Technique Catalog | Enchanted Blade Kit &amp; Innate Arts",
     "world/glossary.html": "Kagurabachi Glossary | Enchanted Blades, Contracts, True Realm",
     "world/battles.html": "Kagurabachi Battles | Chihiro vs Sojo, Rakuzaichi, Hotel",
@@ -63,7 +63,7 @@ TITLE_OVERRIDES = {
     "world/underworld.html": "Kagurabachi Underworld | Cafe Haru Haru, Sojo, Korogumi",
     "world/deaths.html": "Kagurabachi Deaths | Named Fates in Print",
     "world/barriers.html": "Kagurabachi Barriers | HQ Seal, Vessels, Sanso",
-    "world/present.html": "Kagurabachi Present Tense | October, November, the Hunt",
+    "world/present.html": "Kagurabachi Present Tense | December 2026, Yagira, Volume 13",
     "world/circle.html": "Chihiro’s Circle | Shiba, Hakuri, Char, Hiyuki",
     "guide/reading-order.html": "How to Read Kagurabachi | Order, Arcs, Volumes",
     "manga/chapter-1.html": "Kagurabachi Chapter 1 “Mission” | Close Reading",
@@ -188,7 +188,17 @@ TITLE_OVERRIDES = {
     "manga/chapter-114.html": "Kagurabachi Chapter 114 “Kunishige Rokuhira”",
     "manga/chapter-131.html": "Kagurabachi Chapter 131 “Tipping Point”",
     "manga/chapter-132.html": "Kagurabachi Chapter 132 “Misaka”",
-    "manga/chapter-133.html": "Kagurabachi Chapter 133 | Jump 2026 Issue 45",
+    "manga/chapter-133.html": "Kagurabachi Chapter 133 “Misaka Version II”",
+    "manga/chapter-134.html": "Kagurabachi Chapter 134 “Masters of the Sword”",
+    "manga/chapter-135.html": "Kagurabachi Chapter 135 “The War Begins”",
+    "manga/chapter-136.html": "Kagurabachi Chapter 136 “Mikaboshi”",
+    "manga/chapter-137.html": "Kagurabachi Chapter 137 “Fork”",
+    "manga/chapter-138.html": "Kagurabachi Chapter 138 “Heavy Charge”",
+    "manga/chapter-139.html": "Kagurabachi Chapter 139 “Battle at Yagira Villa”",
+    "manga/chapter-140.html": "Kagurabachi Chapter 140 “Battle at Yagira Villa, Part 2”",
+    "manga/chapter-141.html": "Kagurabachi Chapter 141 “Battle at Yagira Villa, Part 3”",
+    "manga/chapter-142.html": "Kagurabachi Chapter 142 “Battle at Yagira Villa, Part 4”",
+    "manga/chapter-143.html": "Kagurabachi Chapter 143 | Jump 2027 Issues 3–4",
     "world/kuro.html": "Kuro (涅) | Enten Technique | Kagurabachi",
     "world/aka.html": "Aka (猩) | Enten Technique | Kagurabachi",
     "world/nishiki.html": "Nishiki (錦) | Enten Technique | Kagurabachi",
@@ -2491,9 +2501,9 @@ def git_lastmod(rel: str) -> str:
             stderr=subprocess.DEVNULL,
         )
         date = out.decode().strip()
-        _LASTMOD[rel] = date or "2026-09-03"
+        _LASTMOD[rel] = date or "2026-12-10"
     except Exception:
-        _LASTMOD[rel] = "2026-09-03"
+        _LASTMOD[rel] = "2026-12-10"
     return _LASTMOD[rel]
 
 
@@ -2608,7 +2618,7 @@ def write_llms():
         f"- [Manga guide]({SITE}/manga/)",
         f"- [Chapter index]({SITE}/manga/chapters.html)",
         f"- [Chapter 131 Tipping Point]({SITE}/manga/chapter-131.html)",
-        f"- [Chapter 132 Misaka]({SITE}/manga/chapter-132.html)",
+        f"- [Chapter 142 Battle at Yagira Villa, Part 4]({SITE}/manga/chapter-142.html)",
         f"- [October 2026 update]({SITE}/guide/october-update.html)",
         f"- [Volume map]({SITE}/guide/volume-map.html)",
         f"- [Technique map]({SITE}/guide/technique-map.html)",
