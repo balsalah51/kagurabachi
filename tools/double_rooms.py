@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 ROOT = Path("/workspace")
-LASTMOD = "2026-10-25"
+LASTMOD = "2026-12-10"
 ORIGIN = "https://kagurabachi.org"
 
 # folder, crumb and sitemap heading, hub label, search section

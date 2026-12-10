@@ -1315,6 +1315,11 @@
       <image:caption>jp vol1</image:caption>
     </image:image>
     <image:image>
+      <image:loc>https://kagurabachi.org/assets/official/comics1.png</image:loc>
+      <image:title>comics1</image:title>
+      <image:caption>comics1</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://kagurabachi.org/assets/covers/vol7.jpg</image:loc>
       <image:title>vol7</image:title>
       <image:caption>vol7</image:caption>
@@ -1873,109 +1878,6 @@
       <image:loc>https://kagurabachi.org/assets/panels/The_Tous_defense_of_the_Rakuzaichi.png</image:loc>
       <image:title>The_Tous_defense_of_the_Rakuzaichi</image:title>
       <image:caption>The_Tous_defense_of_the_Rakuzaichi</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://kagurabachi.org/</loc>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/covers/hokazono-commemorative.jpg</image:loc>
-      <image:title>hokazono commemorative</image:title>
-      <image:caption>hokazono commemorative</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/portraits/chihiro.webp</image:loc>
-      <image:title>chihiro</image:title>
-      <image:caption>chihiro</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/panels/enten.webp</image:loc>
-      <image:title>enten</image:title>
-      <image:caption>enten</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/panels/ch009.png</image:loc>
-      <image:title>ch009</image:title>
-      <image:caption>ch009</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/covers/jp-vol1.webp</image:loc>
-      <image:title>jp vol1</image:title>
-      <image:caption>jp vol1</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/panels/ch001.png</image:loc>
-      <image:title>ch001</image:title>
-      <image:caption>ch001</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/panels/ch113.png</image:loc>
-      <image:title>ch113</image:title>
-      <image:caption>ch113</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/portraits/hakuri.webp</image:loc>
-      <image:title>hakuri</image:title>
-      <image:caption>hakuri</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/portraits/yura.webp</image:loc>
-      <image:title>yura</image:title>
-      <image:caption>yura</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/covers/jp-vol10.webp</image:loc>
-      <image:title>jp vol10</image:title>
-      <image:caption>jp vol10</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/covers/teaser-og.jpg</image:loc>
-      <image:title>teaser og</image:title>
-      <image:caption>teaser og</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/portraits/azami.webp</image:loc>
-      <image:title>azami</image:title>
-      <image:caption>azami</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/portraits/sojo.webp</image:loc>
-      <image:title>sojo</image:title>
-      <image:caption>sojo</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/community/07.png</image:loc>
-      <image:title>07</image:title>
-      <image:caption>07</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/portraits/samura.webp</image:loc>
-      <image:title>samura</image:title>
-      <image:caption>samura</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/covers/jp-vol5.webp</image:loc>
-      <image:title>jp vol5</image:title>
-      <image:caption>jp vol5</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/portraits/chihiro-anime-art.jpg</image:loc>
-      <image:title>chihiro anime art</image:title>
-      <image:caption>chihiro anime art</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/portraits/hiyuki.webp</image:loc>
-      <image:title>hiyuki</image:title>
-      <image:caption>hiyuki</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/covers/jp-vol11.webp</image:loc>
-      <image:title>jp vol11</image:title>
-      <image:caption>jp vol11</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://kagurabachi.org/assets/covers/jp-vol2.webp</image:loc>
-      <image:title>jp vol2</image:title>
-      <image:caption>jp vol2</image:caption>
     </image:image>
   </url>
   <url>
