@@ -30,11 +30,7 @@
     <header class="masthead">
       <div class="masthead-inner" id="mast">
         <a class="brand" href="${R}index.html">
-          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
-            <circle cx="32" cy="32" r="30" fill="#9b1419"/>
-            <path d="M14 34c8-10 16-8 20-2 4-8 14-10 18 0-8 10-16 8-20 2-4 8-12 12-18 0z" fill="#e8c547"/>
-            <path d="M18 30c6 2 10 8 8 14" stroke="#0c0b0a" stroke-width="2" fill="none"/>
-          </svg>
+          <img class="brand-mark" src="${R}assets/favicon.svg" width="42" height="42" alt="">
           <span class="brand-name">Kagura<em>bachi</em><span class="brand-kana">カグラバチ 資料庫</span></span>
         </a>
         <form class="site-search" action="${R}search.html" method="get" role="search">

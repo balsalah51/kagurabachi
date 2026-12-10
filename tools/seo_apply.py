@@ -2730,10 +2730,17 @@ def write_manifest():
         "theme_color": "#9b1419",
         "icons": [
             {
+                "src": "/assets/favicon.svg",
+                "sizes": "any",
+                "type": "image/svg+xml",
+                "purpose": "any",
+            },
+            {
                 "src": "/assets/logo.png",
                 "sizes": "512x512",
                 "type": "image/png",
-            }
+                "purpose": "any",
+            },
         ],
     }
     (ROOT / "manifest.webmanifest").write_text(
